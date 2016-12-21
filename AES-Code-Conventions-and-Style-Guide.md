@@ -90,7 +90,7 @@ ADD CONSTRAINT fk_reimbursements_emp_id
 
 ---
 ## Markdown ##
-Use this for all things readme.
+Use markdown for all things readme.
 It looks pretty, and isnt too difficult to pick up.
 
 ### Resources ###
@@ -101,20 +101,33 @@ It looks pretty, and isnt too difficult to pick up.
 ---
 ## Java ##
 
-Base package name: com.revature.aes  
+### Code Conventions ###
+Base package name: `com.revature.aes`
 
-**RICHARD ORR'S PLACEMENT OF CURLY BRACES ARE correct AND beautiful AND wonderful AND SHOULD always,  
-UNDER every CIRCUMSTANCE,  
-BE USED.**
-
-**always.**
-
-**forEVER.**
-
-**aNd EVER.**
+### Style ###
+camelCase and PascalCase for stuff and things none_of_this_awesomeness()
 
 ---
 ## Web Stuff (html/css/js) ##
 this section should not be decided by Matt Pierzynski
 
 ---
+## Git ##
+### Naming Conventions ###
+Team Prefixes:
+  * Core Interface: `core`
+  * Assessment: `asmt`
+  * Test Bank: `bank`
+Branch Names:
+  * Begin with team name
+  * Each subsequent branch name is separated by a hyphen
+  * Feature branches use camelCase for feature names
+  * If multiple people are working on the same feature, make a new branch with name appended
+Sample branch structure:
+```
+core
+core-dev
+core-dev-sendEmail
+core-dev-sendEmail-pski
+core-dev-sendEmail-willie
+```
