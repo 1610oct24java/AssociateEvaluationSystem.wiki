@@ -4,6 +4,36 @@ This document is subject to change and must be referred to often.
 
 Peace
 
+Table of Contents  
+I. [Git](#git)  
+II. [Oracle](#oracle-plsql)  
+III. [Java](#java)  
+IV. [Web](#web-stuff)  
+V. [Markdown](#markdown)   
+
+## Git ##
+### Naming Conventions ###
+Team Prefixes:
+  * Core Interface: `core`
+  * Assessment: `asmt`
+  * Test Bank: `bank`  
+
+Branch Names:
+  * Begin with team name
+  * Each subsequent branch name is separated by a hyphen
+  * Feature branches use camelCase for feature names
+  * If multiple people are working on the same feature, make a new branch with name appended  
+
+Sample branch structure:
+```
+core
+core-dev
+core-dev-sendEmail
+core-dev-sendEmail-pski
+core-dev-sendEmail-willie
+```
+---
+
 ## Oracle PL/SQL ##
 
 ### Code Conventions ###
@@ -87,8 +117,23 @@ ADD CONSTRAINT fk_reimbursements_emp_id
   * we may or may not want to use this as a team
 * [Universal Unique Identifier](https://oracle-base.com/articles/9i/uuid-9i)
   
+---
+
+## Java ##
+
+### Code Conventions ###
+Base package name: `com.revature.aes`
+
+### Style ###
+camelCase and PascalCase for stuff and things none_of_this_awesomeness()
 
 ---
+
+## Web Stuff ##
+this section should not be decided by Matt Pierzynski
+
+---
+
 ## Markdown ##
 Use markdown for all things readme.
 It looks pretty, and isnt too difficult to pick up.
@@ -99,35 +144,3 @@ It looks pretty, and isnt too difficult to pick up.
 * [Learn X in Y Minutes: Markdown](https://learnxinyminutes.com/docs/markdown/)
 
 ---
-## Java ##
-
-### Code Conventions ###
-Base package name: `com.revature.aes`
-
-### Style ###
-camelCase and PascalCase for stuff and things none_of_this_awesomeness()
-
----
-## Web Stuff (html/css/js) ##
-this section should not be decided by Matt Pierzynski
-
----
-## Git ##
-### Naming Conventions ###
-Team Prefixes:
-  * Core Interface: `core`
-  * Assessment: `asmt`
-  * Test Bank: `bank`
-Branch Names:
-  * Begin with team name
-  * Each subsequent branch name is separated by a hyphen
-  * Feature branches use camelCase for feature names
-  * If multiple people are working on the same feature, make a new branch with name appended
-Sample branch structure:
-```
-core
-core-dev
-core-dev-sendEmail
-core-dev-sendEmail-pski
-core-dev-sendEmail-willie
-```
