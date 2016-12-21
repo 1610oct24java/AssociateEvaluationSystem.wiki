@@ -100,6 +100,9 @@ It looks pretty, and isnt too difficult to pick up.
 
 ---
 ## Java ##
+
+Base package name: `com.revature.aes`  
+
 **RICHARD ORR'S PLACEMENT OF CURLY BRACES ARE correct AND beautiful AND wonderful AND SHOULD always,  
 UNDER every CIRCUMSTANCE,  
 BE USED.**
