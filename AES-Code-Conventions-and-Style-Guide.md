@@ -21,6 +21,8 @@ Team Prefixes:
 Branch Names:
   * Begin with team name
   * Each subsequent branch name is separated by a hyphen
+  * _Staging_ branch is appended with dev
+  * All feature branches extend dev, but do not contain the dev keyword
   * Feature branches use camelCase for feature names
   * If multiple people are working on the same feature, make a new branch with name appended  
 
@@ -28,9 +30,9 @@ Sample branch structure:
 ```
 core
 core-dev
-core-dev-sendEmail
-core-dev-sendEmail-pski
-core-dev-sendEmail-willie
+core-sendEmail
+core-sendEmail-pski
+core-sendEmail-willie
 ```
 ---
 
