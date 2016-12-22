@@ -1,3 +1,6 @@
+#Typography
+##Font
+Futura (Shared in Slack resources channel)
 #Color
 ##Hex Codes
 * Revature Main Orange:  		f26925
