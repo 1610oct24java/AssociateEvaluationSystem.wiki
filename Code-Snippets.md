@@ -3,8 +3,7 @@
 Use the following schema to define command line arguments.
 The comment block should be in the solution file for the particular snippet.
 
-`
-
+``
 /*
 	@ArgSet(1)
 	argument1 % Comment about argument1
