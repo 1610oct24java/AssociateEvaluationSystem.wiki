@@ -82,6 +82,7 @@ for ArgSet(3).
 
       @ArgSet(2)
       thisisnotapalindrome % false
+      bob % this second argument is ignored
 
       @ArgSet(3)
       anna % true
@@ -94,7 +95,7 @@ for ArgSet(3).
 
     > java Palindrome racecar
     true
-    > java Palindrome thisisnotapalindrome
+    > java Palindrome thisisnotapalindrome bob
     false
     > java Palindrome anna
     true
