@@ -3,6 +3,10 @@
 Use the following schema to define command line arguments.
 The comment block should be in the solution file for the particular snippet.
 
+Also, for the purposes of grading, only the OUTPUT of a file will be compared 
+to the output of the solution for grading. Thus, the solution file MUST include 
+a system.out.println(), << cout, printf(), etc. And the prompt should indicate 
+that the submitted file must include the same for grading purposes.
 
     /*
       @ArgSet(1)
