@@ -47,27 +47,27 @@ for ArgSet(3).
 ***
 
 
-**Full Example**
+### Full Example
 
     public class Palindrome
     {
         public static boolean isPalindrome(String s)
         {
-            	if(s.length()==0)
-		    return false;
-		else if(s.length()==1)
-		    return true;
-		else if(s.length()==2)
-		{
-		    if(s.charAt(0)==s.charAt(1))
-		        return true;
-		    else
-                        return false;
-		}
-		else if(s.charAt(0)==s.charAt(s.length()-1))
-		    return palindrome(s.substring(1,s.length()-1));
-		else
+            if(s.length()==0)
+                return false;
+            else if(s.length()==1)
+                return true;
+            else if(s.length()==2)
+            {
+                if(s.charAt(0)==s.charAt(1))
+                    return true;
+                else
                     return false;
+            }
+            else if(s.charAt(0)==s.charAt(s.length()-1))
+                return palindrome(s.substring(1,s.length()-1));
+            else
+                return false;
         }
 
         public static void main(String[] args)
@@ -78,17 +78,25 @@ for ArgSet(3).
 
     /*
       @ArgSet(1)
-      racecar % Comment about argument1
+      racecar % true
 
       @ArgSet(2)
-      thisisnotapalindrome % Comment about argument1
+      thisisnotapalindrome % false
 
       @ArgSet(3)
-      madam % Comment about argument1
+      anna % true
 
       @ArgSet(4)
-      raceCar % Comment about argument1
+      raceCar % false (capitalization)
     */
 
+### Execution:
 
-***
+    > java Palindrome racecar
+    true
+    > java Palindrome thisisnotapalindrome
+    false
+    > java Palindrome anna
+    true
+    > java Palindrome raceCar
+    false
