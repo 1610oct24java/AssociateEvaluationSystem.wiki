@@ -6,7 +6,7 @@ An S3 bucket in Amazon uses a key instead of a filename to reference a specific 
 
 Code snippet template should be named with the same key as their **TEMPLATE_ID** in the database.
 
-The full path is */snippets/templates/**TEMPLATE_ID***.
+The full path is /snippets/templates/**TEMPLATE_ID**.
 
 
 ## Solutions
