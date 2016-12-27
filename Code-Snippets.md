@@ -1,3 +1,14 @@
+## Uploads
+
+### TestBank Team
+
+An S3 bucket in Amazon uses a key instead of a filename to reference a specific file.
+
+Code snippet template should be named with the same key as their **TEMPLATE_ID** in the database.
+
+The full path is */snippets/templates/**TEMPLATE_ID***.
+
+
 ## Solutions
 
 Use the following schema to define command line arguments.
