@@ -1,6 +1,10 @@
-## Uploads
+## Evaluation
 
-### TestBank Team
+We are using the Ideone API to evaluate code snippets.
+Documentation: http://ideone.com/files/ideone-api.pdf
+
+
+## Uploads
 
 An S3 bucket in Amazon uses a key instead of a filename to reference a specific file.
 
