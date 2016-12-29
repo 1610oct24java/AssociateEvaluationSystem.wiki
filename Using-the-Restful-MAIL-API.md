@@ -1,3 +1,4 @@
+#Every Endpoints are accessed with POST
 ##End Points you can access
 * /candidiateNeedsQuiz          
   * This is used to send a candidate their quiz. You need send the candidates E-Mail, the link to the quiz, their temporary password, **AND AN ID of 1.** In that order. An example of an acceptable JSON is below. Please provide them in the order shown with the keys shown. **Keys-> candidateEmail, link, tempPass, id.**
