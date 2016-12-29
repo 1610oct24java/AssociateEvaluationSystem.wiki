@@ -21,7 +21,7 @@
 
 * /recruiterReturnGradeEmail
 
-   *This is used to send the recruiter an E-Mail that their candidate has completed their quiz and the grade they received. You need to send the recruiters E-Mail, candidates name, and the candidates grade, **AND AN ID of 3.** in that order. An example of an acceptable JSON is below. Please provide them in the order shown with the keys shown. **Keys-> recruiterEmail, candidateName, grade, id.**
+   * This is used to send the recruiter an E-Mail that their candidate has completed their quiz and the grade they received. You need to send the recruiters E-Mail, candidates name, and the candidates grade, **AND AN ID of 3.** in that order. An example of an acceptable JSON is below. Please provide them in the order shown with the keys shown. **Keys-> recruiterEmail, candidateName, grade, id.**
 
     ```javascript
      "recruiterEmail": "exampleRecuiterEmail@gmail.com"
