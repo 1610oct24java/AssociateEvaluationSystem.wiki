@@ -16,7 +16,7 @@ The full path is /snippets/templates/**TEMPLATE_ID**.
 
 ## Solutions
 
-Use the following schema to define command line arguments.
+Use the following schema to define command line arguments (note: individual command line arguments cannot contain white space).
 The comment block should be in the solution file for the particular snippet.
 
 Also, for the purposes of grading, only the OUTPUT of a file will be compared 
