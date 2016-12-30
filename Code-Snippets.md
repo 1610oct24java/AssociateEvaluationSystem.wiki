@@ -2,7 +2,7 @@
 
 We are building a separate service (on a separate EC2 instance) to compile and run the code snippets.
 
-Languages Supported: Java(8), C, C++, C#
+Languages Supported: Java(8)[.java], C[.c], C++[.cpp], C#[.cs]
 
 ## Uploads
 
