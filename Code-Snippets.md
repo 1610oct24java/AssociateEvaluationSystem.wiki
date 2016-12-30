@@ -1,9 +1,8 @@
 ## Evaluation
 
-We are using the Ideone API to evaluate code snippets.
+We are building a separate service (on a separate EC2 instance) to compile and run the code snippets.
 
-Documentation: http://ideone.com/files/ideone-api.pdf
-
+Languages Supported: Java(8), C, C++, C#
 
 ## Uploads
 
