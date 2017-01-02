@@ -1,14 +1,16 @@
-#Every Endpoints are accessed with POST
+#Access the ONE endpoint with a post.
 ##End Points you can access
-* /candidiateNeedsQuiz          
-  * This is used to send a candidate their quiz. You need send the candidates E-Mail, the link to the quiz, their temporary password, **AND AN ID of 1.** In that order. An example of an acceptable JSON is below. Please provide them in the order shown with the keys shown. **Keys-> candidateEmail, link, tempPass, id.**
+* /user/{userEmail}/mail  
+  *userEmail is the candidate's email that you need to send an Email for, never will it be the recruiter. There are currently three situations where an email needs to be sent. 
+        
+  * 1. Candidate needs to be sent their quiz. You will need to provide a link, tempPass, a blank assessmentId, and a "type". For this situation the type will be candidiateNeedsQuiz. An example of a JSON for this situation would be as follows: 
 
-    ```javascript
-     "candidateEmail": "example@gmail.com"
-     "link": "google.com"
-     "tempPass": "asldfkk"
-     "id": "1"
-    ```
+       ```javascript
+      "link": "google.com",
+      "tempPass": "asdfasdf",
+      "type": "candidiateNeedsQuiz",
+      "assessmentId": ""
+      ```
 
 * /canidateNOTCompletedEmail  
   * This is used to send both the candidate and the recruiter an E-Mail that the candidate did NOT take their quiz in the time allowed. You need to send the candidates E-Mail, the recruiters E-Mail, the candidates name, **AND AN ID of 2.** In that order. An example of an acceptable JSON is below. Please provide them in the order shown with the keys shown. **Keys-> candidateEmail, recruiterEmail, candidateName, id.**
