@@ -11,7 +11,7 @@
       "type": "candidiateNeedsQuiz",
       "assessmentId": ""
       ```
-  * This is used to send both the candidate and the recruiter an E-Mail that the candidate did NOT take their quiz in the time allowed. You will need to provide a link, tempPass, a blank assessmentId, and a "type". For this situation the type will be canidateNotCompleted. An example of a JSON for this situation would be as follows: 
+  * This is used to send both the candidate and the recruiter an E-Mail that the candidate did NOT take their quiz in the time allowed. You will need to provide a blank link, blank tempPass, a blank assessmentId, and a "type". For this situation the type will be canidateNotCompleted. An example of a JSON for this situation would be as follows: 
 
        ```javascript
       "link": "",
@@ -20,11 +20,11 @@
       "assessmentId": ""
       ```
 
-   * This is used to send the recruiter an E-Mail that their candidate has completed their quiz and the grade they received. You will need to provide a link, tempPass, a blank assessmentId, and a "type". For this situation the type will be candidateCompleted. An example of a JSON for this situation would be as follows: 
+   * This is used to send the recruiter an E-Mail that their candidate has completed their quiz and the grade they received. You will need to provide a blank link, blank tempPass, and an assessmentId, and a "type". For this situation the type will be candidateCompleted. An example of a JSON for this situation would be as follows: 
 
         ```javascript
       "link": "",
       "tempPass": "",
       "type": "candidateCompleted",
-      "assessmentId": ""
+      "assessmentId": "3"
       ```
