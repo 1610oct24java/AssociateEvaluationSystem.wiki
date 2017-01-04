@@ -8,7 +8,7 @@
        ```javascript
       "link": "google.com",
       "tempPass": "asdfasdf",
-      "type": "candidiateNeedsQuiz",
+      "type": "candidateNeedsQuiz",
       "assessmentId": ""
       ```
   * This is used to send both the candidate and the recruiter an E-Mail that the candidate did NOT take their quiz in the time allowed. You will need to provide a blank link, blank tempPass, a blank assessmentId, and a "type". For this situation the type will be canidateNotCompleted. An example of a JSON for this situation would be as follows: 
