@@ -8,7 +8,7 @@ Languages Supported: Java(8)[.java], C[.c], C++[.cpp], C#[.cs]
 
 An S3 bucket in Amazon uses a key instead of a filename to reference a specific file.
 
-Code snippet template should be named with the same key = **template_TEMPLATE_ID** in the database.
+Code snippet template should be named with the key = template_**TEMPLATE_ID** in the database.
 
 The full path is /snippets/templates/**TEMPLATE_ID**.
 
