@@ -129,5 +129,7 @@ for ArgSet(3).
     false
 
 ### Implementing Additional Languages:
+In general, enabling additional languages in the service should be as simple as adding an else if case to the bash script that specifies the compilation command, output filename (if relevant), and execution command. 
+
 
 
