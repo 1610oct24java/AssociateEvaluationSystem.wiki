@@ -1,8 +1,9 @@
+# **hulqBASH**: Hosted Universal Language Qualifier in BASH
 ## Evaluation
 
-We are building a separate service (on a separate EC2 instance) to compile and run the code snippets.
+We are hosting an independent service (on a separate EC2 instance) to compile, execute, and evaluate source code.
 
-Languages Supported: Java(8)[.java], C[.c], C++[.cpp], C#[.cs]
+Languages Currently Supported: Java(8)[.java], C[.c], C++[.cpp], C#[.cs]
 
 ## Uploads
 
@@ -121,3 +122,5 @@ for ArgSet(3).
     true
     > java Palindrome raceCar
     false
+
+### Implementing Additional Languages:
