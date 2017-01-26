@@ -3,12 +3,14 @@
 * /user/{userEmail}/mail  
   * userEmail is the candidate's email that you need to send an Email to.
 
+
 To send a candidate their quiz send a JSON object as follows.
   Link: the link of the login page for the candidate.
   tempPass: the temporary password for the candidate.
   type: candidateNeedsQuiz.
-  assessmentId: This is left blank in this case.
-
+  assessmentId: Blank.
+      
+  EXAMPLE candidateNeedsQuiz:
       {
           "link": "google.com",
           "tempPass": "asdfasdf",
@@ -16,14 +18,14 @@ To send a candidate their quiz send a JSON object as follows.
           "assessmentId": ""
       }
 
-  * This is used to send both the candidate and the recruiter an E-Mail that the candidate did NOT take their quiz in the time allowed. You will need to provide a blank link, blank tempPass, a blank assessmentId, and a "type". For this situation the type will be "candidateNotCompleted". An example of a JSON for this situation would be as follows: 
 
-To send a candidate their quiz send a JSON object as follows.
-  Link: the link of the login page for the candidate.
-  tempPass: the temporary password for the candidate.
+To send a candidate and their recruiter an email because the candidate didn't take the assessment.
+  Link: Blank.
+  tempPass: Blank.
   type: candidateNeedsQuiz.
-  assessmentId: This is left blank in this case.
-      EXAMPLE candidateNotCompleted:
+  assessmentId: Blank.
+    
+  EXAMPLE candidateNotCompleted:
       }
           "link": "",
           "tempPass": "",
@@ -31,8 +33,14 @@ To send a candidate their quiz send a JSON object as follows.
           "assessmentId": ""
       }
 
-   * This is used to send the recruiter an E-Mail of the grade when a candidate finishes their quiz. You will need to provide a blank link, blank tempPass, and an assessmentId, and a "type". For this situation the type will be candidateCompleted. An example of a JSON for this situation would be as follows: 
 
+To send a recruiter an email after a candidate has completed their assessment.
+  Link: Blank.
+  tempPass: Blank.
+  type: candidateNeedsQuiz.
+  assessmentId: The assessment ID of the assessment the candidate completed.
+    
+  EXAMPLE: candidateCompleted
       {
           "link": "",
           "tempPass": "",
