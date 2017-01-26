@@ -24,4 +24,4 @@ This endpoint generates an assessment based on a JSON object with the following 
 **endpoint: "rest/link"**  
 
 This endpoint generates a link based on an assessment.  
-It takes an assessment in the request and returns a String that is  link to the assessment.  
+It takes an assessment object in the request and returns a String that is  link to the assessment.  
