@@ -1,5 +1,5 @@
-AssessmentGeneration  
-endpoint: "user/RandomAssessment"  
+#**Assessment Generation  
+endpoint: "user/RandomAssessment"**  
 
 This endpoint generates an assessment based on a JSON object with the following parameters:  
 **category** : The category of the assessment(SDET, .NET, Java).    
@@ -18,4 +18,10 @@ This endpoint generates an assessment based on a JSON object with the following 
     csQuestions : "1",  
     link        : "",  
     userEmail   : "candidateEmail@gmail.com"  
-}  
+}   
+
+#**Link Generation  
+endpoint: "rest/link"**  
+
+This endpoint generates a link based on an assessment.  
+It takes an assessment in the request and returns a String that is  link to the assessment.  
