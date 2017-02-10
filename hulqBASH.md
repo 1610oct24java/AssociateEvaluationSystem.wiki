@@ -50,13 +50,11 @@ default: false
 values: true, false
 default: false
 
-**grosserrormargin**(double):
-
+**grosserrormargin**(double): indicates the threshold of error of all executions for which a candidate can still receive a non zero grade 
 values: 0.0 - 1.0
 default: 0.0
 
-**caseerrormargin**(double):
-
+**caseerrormargin**(double): indicates the threshold of error for a single execution for which a candidate can still receive a non zero grade (ex: key result = 4, candidate result = 5, caseerrormargin:0.90, grade = 0%)
 values: 0.0 - 1.0
 default: 0.0
 
