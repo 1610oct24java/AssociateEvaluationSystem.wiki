@@ -1,6 +1,6 @@
 # **hulqBASH**: Hosted Universal Language Qualifier in BASH
 ## Description
-A source code evaluation REST service that downloads two files from the S3 bucket used for AES, parses out the command line argument sets from the solution file (in the format specified below), then executes them against eachother through bash scripts.
+A source code evaluation REST service that downloads two files from the S3 bucket used for AES, parses out the command line argument sets and test configuration from the solution file (in the format specified below), then executes them against each other through bash scripts.
 ## Evaluation
 
 We are hosting an independent service (on a separate EC2 instance) to compile, execute, and evaluate source code.
