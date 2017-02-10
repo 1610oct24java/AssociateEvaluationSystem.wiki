@@ -22,21 +22,13 @@ Code snippet solution should be named with the key = **solution_templateId** in 
 Use the following schema to define configuration for evaluation 
 
       @Config
-
       mathmode:false
-
       trimwhitespace:false
-
       extractwhitespace:false
-
       caseignore:false
-
       grosserrormargin:0.0
-
       caseerrormargin:0.0
-
       keyfilename:key.cpp
-
       testfilename:test
 
 ## Solutions
