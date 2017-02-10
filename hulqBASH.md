@@ -34,9 +34,9 @@ Use the following schema to define configuration for evaluation:
       testfilename:test
 
 
-**mathmode**(boolean): indicates that outputs should be numeric, grading will be relative difference of the key output, candidate will recieve 100% if key output is non numeric, 0% if candidate output is non numeric
-values: true, false
-default: false
+**mathmode**(boolean): indicates that outputs should be numeric, grading will be relative difference of the key output, candidate will recieve 100% if key output is non numeric, 0% if candidate output is non numeric</br>
+values: true, false</br>
+default: false</br>
 
 **trimwhitespace**(boolean): indicates that whitespace should be trimmed from both ends of output (for both candidate and key)
 values: true, false
