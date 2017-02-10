@@ -60,7 +60,6 @@ default: 0.0
 
 **keyfilename**(string): the name that the key file needs to have in order to be compiled and executed _MUST_ include file extension
 
-
 **testfilename**(string): the name that the candidates file should be named in order to be compiled and executed _MUST NOT_ include file extension
  
 ## Solutions
