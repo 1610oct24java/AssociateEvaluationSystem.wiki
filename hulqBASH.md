@@ -19,6 +19,8 @@ Code snippet solution should be named with the key = **solution_templateId** in 
 * This file is a complete source file (to be used for evaluation, containing command line argument sets).
 
 ## Config
+### This should be done within the same comment block as the arguments (see below)
+#### keyfilename _AND_ testfilename **MUST** be defined
 Use the following schema to define configuration for evaluation: 
 
       @Config
@@ -52,14 +54,16 @@ default: false
 
 values: 0.0 - 1.0
 default: 0.0
+
 **caseerrormargin**(double):
 
 values: 0.0 - 1.0
 default: 0.0
-**keyfilename**(string): the name that the key file needs to have in order to be compiled and executed MUST include file extension
 
-values: *.*
-testfilename(string):
+**keyfilename**(string): the name that the key file needs to have in order to be compiled and executed _MUST_ include file extension
+
+
+**testfilename**(string): the name that the candidates file should be named in order to be compiled and executed _MUST NOT_ include file extension
  
 ## Solutions
 
