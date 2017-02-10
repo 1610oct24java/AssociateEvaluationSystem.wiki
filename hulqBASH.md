@@ -18,12 +18,22 @@ Code snippet solution should be named with the key = **solution_templateId** in 
 
 * This file is a complete source file (to be used for evaluation, containing command line argument sets).
 
-
+## Config
+Use the following schema to define configuration for evaluation 
+      @Config
+      mathmode:false
+      trimwhitespace:false
+      extractwhitespace:false
+      caseignore:false
+      grosserrormargin:0.0
+      caseerrormargin:0.0
+      keyfilename:key.cpp
+      testfilename:test
 
 ## Solutions
 
 Use the following schema to define command line arguments (note: individual command line arguments cannot contain white space, single quotes, double quotes, or back-ticks).
-The comment block should be in the solution file for the particular snippet.
+The comment block should be in the solution file.
 
 Also, for the purposes of grading, only the OUTPUT of a file will be compared 
 to the output of the solution for grading. Thus, the solution file MUST include 
@@ -103,6 +113,16 @@ for ArgSet(3).
     }
 
     /*
+      @Config
+      mathmode:false
+      trimwhitespace:false
+      extractwhitespace:false
+      caseignore:false
+      grosserrormargin:0.0
+      caseerrormargin:0.0
+      keyfilename:key.cpp
+      testfilename:test
+
       @ArgSet(1)
       racecar % true
 
