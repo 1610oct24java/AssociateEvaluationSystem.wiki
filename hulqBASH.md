@@ -19,7 +19,7 @@ Code snippet solution should be named with the key = **solution_templateId** in 
 * This file is a complete source file (to be used for evaluation, containing command line argument sets).
 
 ## Config
-Use the following schema to define configuration for evaluation 
+Use the following schema to define configuration for evaluation: 
 
       @Config
       mathmode:false
@@ -31,6 +31,36 @@ Use the following schema to define configuration for evaluation
       keyfilename:key.cpp
       testfilename:test
 
+
+**mathmode**(boolean): indicates that outputs should be numeric, grading will be relative difference of the key output, candidate will recieve 100% if key output is non numeric, 0% if candidate output is non numeric
+values: true, false
+default: false
+
+**trimwhitespace**(boolean): indicates that whitespace should be trimmed from both ends of output (for both candidate and key)
+values: true, false
+default: false
+
+**extractwhitespace**(boolean): indicates that whitespace should be removed from interior of output (for both candidate and key)
+values: true, false
+default: false
+
+**caseignore**(boolean): indicates that case should be ignored for output (for both candidate and key)
+values: true, false
+default: false
+
+**grosserrormargin**(double):
+
+values: 0.0 - 1.0
+default: 0.0
+**caseerrormargin**(double):
+
+values: 0.0 - 1.0
+default: 0.0
+**keyfilename**(string): the name that the key file needs to have in order to be compiled and executed MUST include file extension
+
+values: *.*
+testfilename(string):
+ 
 ## Solutions
 
 Use the following schema to define command line arguments (note: individual command line arguments cannot contain white space, single quotes, double quotes, or back-ticks).
