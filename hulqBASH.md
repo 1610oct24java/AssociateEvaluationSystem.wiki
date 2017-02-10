@@ -20,16 +20,25 @@ Code snippet solution should be named with the key = **solution_templateId** in 
 
 ## Config
 Use the following schema to define configuration for evaluation 
-`     @Config
+
+      @Config
+
       mathmode:false
+
       trimwhitespace:false
+
       extractwhitespace:false
+
       caseignore:false
+
       grosserrormargin:0.0
+
       caseerrormargin:0.0
+
       keyfilename:key.cpp
+
       testfilename:test
-`
+
 ## Solutions
 
 Use the following schema to define command line arguments (note: individual command line arguments cannot contain white space, single quotes, double quotes, or back-ticks).
