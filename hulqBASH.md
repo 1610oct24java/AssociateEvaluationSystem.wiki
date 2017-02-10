@@ -36,29 +36,38 @@ Use the following schema to define configuration for evaluation:
 
 **mathmode**(boolean): indicates that outputs should be numeric, grading will be relative difference of the key output, candidate will recieve 100% if key output is non numeric, 0% if candidate output is non numeric
 
-values: true, false
+_values:_ true, false
 
-default: false
+_default:_ false
 
 **trimwhitespace**(boolean): indicates that whitespace should be trimmed from both ends of output (for both candidate and key)
-values: true, false
-default: false
+
+_values:_ true, false
+
+_default:_ false
 
 **extractwhitespace**(boolean): indicates that whitespace should be removed from interior of output (for both candidate and key)
-values: true, false
-default: false
+
+_values:_ true, false
+
+_default:_ false
 
 **caseignore**(boolean): indicates that case should be ignored for output (for both candidate and key)
-values: true, false
-default: false
 
-**grosserrormargin**(double): indicates the threshold of error of all executions for which a candidate can still receive a non zero grade 
-values: 0.0 - 1.0
-default: 0.0
+_values:_ true, false
+_default:_ false
+
+**grosserrormargin**(double): indicates the threshold of error of all executions for which a candidate can still receive a non zero grade (applies same logic as caseerrormargin to overall grade)
+
+_values:_ 0.0 - 1.0
+
+_default:_ 0.0
 
 **caseerrormargin**(double): indicates the threshold of error for a single execution for which a candidate can still receive a non zero grade (ex: key result = 4, candidate result = 5, caseerrormargin:0.90, grade = 0%)
-values: 0.0 - 1.0
-default: 0.0
+
+_values:_ 0.0 - 1.0
+
+_default:_ 0.0
 
 **keyfilename**(string): the name that the key file needs to have in order to be compiled and executed _MUST_ include file extension
 
