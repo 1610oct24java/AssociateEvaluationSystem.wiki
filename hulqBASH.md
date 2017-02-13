@@ -11,12 +11,7 @@ Languages Currently Supported: Java(8)[.java], C[.c], C++[.cpp], C#[.cs]
 
 An S3 bucket in Amazon uses a key instead of a filename to reference a specific file.
 
-Code snippet template should be named with the key = **template_templateId** in the database.
-* This file is an incomplete source file (to be provided to the individual taking the assessment).
-
-Code snippet solution should be named with the key = **solution_templateId** in the database.
-
-* This file is a complete source file (to be used for evaluation, containing command line argument sets).
+the names of these keys are unimportant with regard to hulqBASH, as the application will rename them internally based on the specifications provided in the config.
 
 ## Config
 ### This should be done within the same comment block as the arguments (see below)
