@@ -192,7 +192,7 @@ for ArgSet(3).
     false
 
 ### Implementing Additional Languages:
-In general, enabling additional languages in the service should be as simple as adding an else if case to the bash script that specifies the compilation command, output filename (if relevant), and execution command. 
+hulqBASH v2 includes several major improvements, the most important of which is the modularity of language implementation. The BASH source implements config files for each language, and includes a readme file that enumerates the specifications for adding new configurations to the system. 
 
 
 
