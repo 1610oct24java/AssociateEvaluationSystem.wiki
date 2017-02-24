@@ -4,5 +4,5 @@ Add all the stuff that people wrong with AES here.
 * The header doesn't load in the trainer view.
 
 * Re-entering candidates
-   # If an email is already in the database, and you try to register a candidate with that email, the first and last name must match, or an assessment is not created
-   # If a candidate takes more than one assessment, their score will always be N/A
+   : If an email is already in the database, and you try to register a candidate with that email, the first and last name must match, or an assessment is not created
+   : If a candidate takes more than one assessment, their score will always be N/A
