@@ -26,4 +26,4 @@ The deleted category can no longer be used when creating assessments.
 
 Example: Deleting the category "Python"
 
-http://localhost:8090/aes/category/Python
+category/Python
