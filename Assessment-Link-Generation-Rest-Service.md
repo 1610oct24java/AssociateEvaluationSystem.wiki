@@ -2,6 +2,7 @@
 **endpoint: "user/RandomAssessment"**  
 
 This endpoint generates an assessment based on a JSON object with the following parameters:
+
 To allow for multiple categories, we get one or more copies of the 5 elements that follow: category, mcQuestion, msQuestion, ddQuestion and csQuestion. To avoid naming conflicts, all of them need to be preceded by cat'x' where x is a number starting from 1 and increasing by 1 for each category. 
 **category** : The category of the assessment(SDET, .NET, Java).    
 **mcQuestion** : The number of multiple questions to be in the assessment.  
