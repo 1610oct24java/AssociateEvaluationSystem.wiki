@@ -5,4 +5,5 @@ Takes a JSON with the filename for the file to be uploaded to hulqBASH. The file
 Example:  
 {  
 file = "palindrome.txt"  
-}
+}  
+Also important: https://github.com/1610oct24java/AssociateEvaluationSystem/wiki/File-Uploading-(CSV,-Aiken)
