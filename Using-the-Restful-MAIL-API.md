@@ -22,7 +22,7 @@ To send a candidate their quiz send a JSON object as follows.
 To send a candidate and their recruiter an email because the candidate didn't take the assessment.  
   Link: Blank.  
   tempPass: Blank.  
-  type: candidateNeedsQuiz.  
+  type: candidateNotCompleted.  
   assessmentId: Blank.  
     
   EXAMPLE candidateNotCompleted:  
@@ -37,7 +37,7 @@ To send a candidate and their recruiter an email because the candidate didn't ta
 To send a recruiter an email after a candidate has completed their assessment.  
   Link: Blank.  
   tempPass: Blank.  
-  type: candidateNeedsQuiz.  
+  type: candidateCompleted.  
   assessmentId: The assessment ID of the assessment the candidate completed.  
     
   EXAMPLE: candidateCompleted  
