@@ -7,4 +7,4 @@ List of known bugs in the AES:
    : If an email is already in the database, and you try to register a candidate with that email, the first and last name must match, or an assessment is not created  
    : If a candidate takes more than one assessment, their score will always be N/A  
 
-*File Upload Rest Service successfully uploads the file you specify, however the formatting of Aiken files causes issues if not perfect.
+* File Upload Rest Service successfully uploads the file you specify, however the formatting of Aiken files causes issues if not perfect.
