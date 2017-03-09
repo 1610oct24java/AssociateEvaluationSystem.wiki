@@ -2,4 +2,6 @@ This rest endpoint returns the number of questions in the database of the specif
 
 # Endpoint: /question/{category}/count
 Inputs : Path variable - category
+         
+
          Request Body  - format
