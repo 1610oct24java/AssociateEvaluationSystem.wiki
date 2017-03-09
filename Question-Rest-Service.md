@@ -7,7 +7,7 @@ Takes a question object as input and persists it to the database. Returns the sa
 * 1 = Multiple Choice
 * 2 = Multiple Select
 * 3 = Drag and Drop
-* 4 = Code Snippet  
+* 4 = Code Snippet
 
 **questionCategory**: It is a set of one or more category objects to which the question belongs eg: a question could be both Java and Data Structures.
 ###Category JSON
@@ -30,3 +30,12 @@ Takes a question object as input and persists it to the database. Returns the sa
 
 **snippetTemplates**: Used instead of "option" for code snippet questions. Set null for all other questions.  
 ###Snippet Template JSON
+**snippetTemplateId**: The unique identifier in the database.  
+**fileType**: A string specifying the type of file. Can be "c++", "java".  
+**templateUrl**: The name of the file with pre-written part of the code given to the test taker.  
+**solutionUrl**: The name of the solution file with working code.  
+
+EXAMPLE:  
+{  
+questionId = null,  
+format = 1,
