@@ -1,6 +1,6 @@
 ##Add new question to database
 
-**endpoint: "question"**  
+**endpoint: "question", POST method**  
 Takes a question object as input and persists it to the database. Returns the saved object if successful. Fields are:  
 **questionId**: Should be set as null, will be filled when added to database.  
 **format**: The format ID for the question which is a number from 1 to 4 as follows:
@@ -38,4 +38,37 @@ Takes a question object as input and persists it to the database. Returns the sa
 EXAMPLE:  
 {  
 questionId = null,  
-format = 1,
+format = "1",  
+questionCategory = { {categoryId = null, categoryName = "Java"} },  
+questionText = "What is Inheritance?",  
+questionTags = null,  
+option = {  
+{optionId = null,  
+optionText = "The ability for one class to pass on select properties and behaviors to a subclass which extends it.",  
+correct = "1" },  
+{optionId = null,
+optionText = "When two methods in the same class have the same name, but are differentiated by the parameters which are passed in.",  
+correct = "0" }  
+},  
+dragdrop = null,  
+snippetTemplates = null  
+}  
+##Retrieve Single Question from the Database
+**Currently not in use**  
+
+##Deleting Drag-Drop Option by ID
+**endpoint: "question/deleteDragDrop/{dragDropId}"**  
+Takes in the id of the option to be deleted from the question and modifies the question in the database.  
+EXAMPLE: http://localhost:8090/aes/question/deleteDragDrop/34  
+
+##Retrieve All Questions from the Database
+**endpoint: "question", GET method**  
+When accessed with no arguments, we receive a List of all the questions as Question objects  
+EXAMPLE: http://localhost:8090/aes/question/  
+
+##Retrieve Questions by Format
+**endpoint: "question/{format}", GET method**  
+Takes the format JSON and returns the List of all questions of that format.  
+EXAMPLE: http://localhost:8090/aes/question/{formatId = "1", formatName = "Multiple Choice"}  
+
+ 
