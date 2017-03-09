@@ -11,6 +11,13 @@ Takes a question object as input and persists it to the database. Returns the sa
 * 3 = Drag and Drop
 * 4 = Code Snippet  
 
-**questionCategory**: It is a set of one or more category objects to which the question belongs eg: Java, Data Structures.  
+**questionCategory**: It is a set of one or more category objects to which the question belongs eg: a question could be both Java and Data Structures.  
+###Category JSON
+**categoryId**: The unique identifier of the category in the database  
+**categoryName**: The name of the category  
+
 **questionText**: It is a string that is only the question, not the options.  
 **questionTags**: Not used currently, meant for future functionality. Set to null always.  
+**option**: A set of Option objects, each of them meant for one of the options of the question.
+###Option JSON
+****:
