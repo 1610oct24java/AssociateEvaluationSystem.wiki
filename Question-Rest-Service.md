@@ -10,4 +10,7 @@ Takes a question object as input and persists it to the database. Returns the sa
 * 2 = Multiple Select
 * 3 = Drag and Drop
 * 4 = Code Snippet  
-**questionCategory**: It is a set of one or more category objects **In progress**
+
+**questionCategory**: It is a set of one or more category objects to which the question belongs eg: Java, Data Structures.  
+**questionText**: It is a string that is only the question, not the options.  
+**questionTags**: Not used currently, meant for future functionality. Set to null always.  
