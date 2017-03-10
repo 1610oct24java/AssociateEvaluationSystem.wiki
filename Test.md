@@ -1,23 +1,48 @@
 |Method|Endpoint|Usage|
 |---|---|---|
-|GET|[/admin/employees](www.google.com)|Get Employees|
-|PUT|/admin/{email}/employees/{index}|Get Employee by ID|
-
-<table style="width:100%">
-  <tr>
-    <th>Firstname</th>
-    <th>Lastname</th> 
-    <th>Age</th>
-  </tr>
-  <tr>
-    <td>Jill</td>
-    <td>Smith</td> 
-    <td>50</td>
-  </tr>
-  <tr>
-    <td>Eve</td>
-    <td>Jackson</td> 
-    <td>94</td>
-  </tr>
-</table>
+|GET|[/admin/employees](www.google.com)|Get Employees||
+|PUT|/admin/{email}/employees/{index}|Get Employee by ID||
+|DELETE|/admin/{email}/candidates/{index}||
+|POST|/admin/recruiter/{email}/{lastname}/{firstname}||
+|POST|/admin/trainer/{email}/{lastname}/{firstname}||
+|POST|/user/RandomAssessment||
+|GET|/candidate/{email}/link||
+|GET|/category||
+|POST|/category||
+|DELETE|/category/{name}||
+|POST|/parseAiken||
+|GET|/format||
+|GET|/format/{id}||
+|POST|/rest/link||
+|POST|/rest/submitAssessment||
+|GET|/rest/{id}||
+|POST|/rest/quickSaveAssessment||
+|GET|/||
+|POST|/user/{userEmail}/mail||
+|POST|/question||
+|POST|/question/refresh/{optionId}||
+|POST|/question/deleteDragDrop/{dragDropId}||
+|GET|/question||
+|GET|/question/{format}||
+|PUT|/question||
+|DELETE|/question/{id}||
+|POST|/fullQuestion||
+|POST|/question/addOption/{questionId}||
+|POST|/question/addDragDrop/{questionId}||
+|POST|/question/markAllIncorrect/{questionId}||
+|POST|/question/changeCorrect/{optionId}||
+|POST|/recruiter/{email}/candidates||
+|GET|/recruiter/{email}/candidates||
+|GET|/recruiter/{email}/candidates/{index}||
+|PUT|/recruiter/{email}/candidates/{index}||
+|DELETE|/recruiter/{email}/candidates/{index}||
+|POST|/recruiter/{email}/init||
+|GET|/roles/init||
+|GET|/rest/users||
+|GET|/rest/s3upload/{key}||
+|GET|/tag||
+|POST|/tag||
+|DELETE|/tag/{name}||
+|GET|/testQuestion||
+|GET|/security/auth||
 
