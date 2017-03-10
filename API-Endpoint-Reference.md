@@ -1,11 +1,11 @@
 |Method|Endpoint|Usage|
 |---|---|---|
-|GET|/admin/employees|Get Employees||
-|PUT|/admin/{email}/employees/{index}|Get Employee by ID||
-|DELETE|/admin/{email}/candidates/{index}||
-|POST|/admin/recruiter/{email}/{lastname}/{firstname}||
-|POST|/admin/trainer/{email}/{lastname}/{firstname}||
-|POST|/user/RandomAssessment||
+|GET|/admin/employees|Get Employees|
+|PUT|/admin/{email}/employees/{index}|Get Employee|
+|DELETE|/admin/{email}/candidates/{index}|Delete Candidate|
+|POST|/admin/recruiter/{email}/{lastname}/{firstname}|Create Recruiter|
+|POST|/admin/trainer/{email}/{lastname}/{firstname}|Create Trainer|
+|POST|/user/RandomAssessment|Create a Random Assessment|
 |GET|/candidate/{email}/link||
 |GET|/category||
 |POST|/category||
