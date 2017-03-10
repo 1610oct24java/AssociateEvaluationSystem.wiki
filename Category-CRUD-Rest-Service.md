@@ -14,8 +14,8 @@ We can also send a single Category JSON object to the endpoint to create a new c
 
 Example: Inserting a new category "Python"  
 {  
-categoryId : null,  
-categoryName : "Python"  
+    categoryId : null,  
+    categoryName : "Python"  
 }
 
 ##Deleting a Category
