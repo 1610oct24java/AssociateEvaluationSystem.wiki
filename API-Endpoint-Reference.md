@@ -1,6 +1,6 @@
 |Method|Endpoint|Usage|
 |---|---|---|
-|GET|[/admin/employees](www.google.com)|Get Employees||
+|GET|/admin/employees|Get Employees||
 |PUT|/admin/{email}/employees/{index}|Get Employee by ID||
 |DELETE|/admin/{email}/candidates/{index}||
 |POST|/admin/recruiter/{email}/{lastname}/{firstname}||
