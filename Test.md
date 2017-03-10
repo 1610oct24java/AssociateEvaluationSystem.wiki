@@ -1,3 +1,3 @@
 |Method|Endpoint|Usage|
 |---|---|---|
-|GET|/admin/employees|Get Employees|
+|GET|[/admin/employees](www.google.com)|Get Employees|
