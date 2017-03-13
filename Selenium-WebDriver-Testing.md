@@ -7,6 +7,8 @@ Uses a utility class to connect to database directly to verify data is being
 entered into the database correctly in the front-end. Still needs work, but you
 can still manually check the database.
 
+Currently implemented tests check that recruiters can navigate properly and register candidates.
+
 Tests can be run individually by
 * Right-clicking package or individual test files
 * Run as
