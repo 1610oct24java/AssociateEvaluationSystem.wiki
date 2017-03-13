@@ -1,6 +1,7 @@
 #Selenium Webdriver  
 
 All Webdriver related testing files can be found in src/test/java
+
 Current test implementation uses POM (Page Object Model) design pattern.
 Uses a utility class to connect to database directly to verify data is being
 entered into the database correctly in the front-end. Still needs work, but you
