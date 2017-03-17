@@ -11,6 +11,12 @@ can still manually check the database.
 
 Currently implemented tests check that recruiters can navigate properly and register candidates.
 
+## Prerequisites ##
+
+Before testing the database locally
+* Make sure to create a local copy of the AES database
+* Change username and password (in databaseconnection.java) to match the local copy
+
 ## Running the Tests ##
 
 Tests can be run individually by
@@ -21,7 +27,6 @@ Tests can be run individually by
 ## Creating Tests ##
 
 New Tests can be created by
-* Navigate to src/test/java
 * Right click on test package
 * New -> Other -> type "junit"
 * Select "JUnit Test Case"
