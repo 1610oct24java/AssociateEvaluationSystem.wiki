@@ -21,11 +21,9 @@ Tests can be run individually by
 ## Creating Tests ##
 
 New Tests can be created by
-* Right clicking test package
-* New JUnit Test Case
-    * if not in drop menu
-    * go to Other...
-    * Look under Java
-    * Look under JUnit
-    * ????
-    * Profit
+* Navigate to src/test/java
+* Right click on test package
+* New -> Other -> type "junit"
+* Select "JUnit Test Case"
+* Click Next
+* Type in Name and click Finish
