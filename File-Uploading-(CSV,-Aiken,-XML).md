@@ -8,5 +8,5 @@ Failure to add this attribute will lead to a 500 error with the following except
 
 ## XML Best Practices
 This XML parser works with LMS output of XML files. Integrating the XML parser into a page consist of adding the Script tag for xmlparser.js and using the extractXml and createQuestions functions. 
-* The extractXml() parse through the xml document and should be run before the createQuestions function. It can pull questions that are multiple choice or multiple select. It was tested to set the category of Java, C#, and Data Structures. 
+* The extractXml() - parse through the xml document and should be run before the createQuestions function. It can pull questions that are multiple choice or multiple select. It was tested to set the category of Java, C#, and Data Structures. 
 * The createdQuestions() - sends a list of question objects to the questions rest controller to be saved to the database.
