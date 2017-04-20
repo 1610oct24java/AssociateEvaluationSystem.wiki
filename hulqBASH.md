@@ -139,7 +139,7 @@ for ArgSet(3).
                     return false;
             }
             else if(s.charAt(0)==s.charAt(s.length()-1))
-                return palindrome(s.substring(1,s.length()-1));
+                return isPalindrome(s.substring(1,s.length()-1));
             else
                 return false;
         }
