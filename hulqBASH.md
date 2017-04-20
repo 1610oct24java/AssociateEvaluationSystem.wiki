@@ -158,7 +158,7 @@ for ArgSet(3).
       caseignore:false
       grosserrormargin:0.0
       caseerrormargin:0.0
-      keyfilename:key.cpp
+      keyfilename:key.java
       testfilename:test
 
       @ArgSet(1)
