@@ -172,16 +172,19 @@ for ArgSet(4).
       testfilename:test
 
       @ArgSet(1)
-      racecar % true
+      5 % Seconds before an executing command in timedout
 
       @ArgSet(2)
+      racecar % true
+
+      @ArgSet(3)
       thisisnotapalindrome % false
       bob % this second argument is ignored
 
-      @ArgSet(3)
+      @ArgSet(4)
       anna % true
 
-      @ArgSet(4)
+      @ArgSet(5)
       raceCar % false (capitalization)
     */
 
