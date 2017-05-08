@@ -80,41 +80,44 @@ that the submitted file must include the same for grading purposes.
 
     /*
       @ArgSet(1)
+      5 % Seconds before an executing command in timedout
+
+      @ArgSet(2)
       argument1 % Comment about argument1
       argument2 % Comment about argument2
       argument3 % Comment about argument3
       argument4 % Comment about argument4
 
-      @ArgSet(2)
+      @ArgSet(3)
       argument1 % Comment about argument1
       argument2 % Comment about argument2
 
-      @ArgSet(3)
+      @ArgSet(4)
       argument1 % Comment about argument1
       argument2 % Comment about argument2
       argument3 % Comment about argument3
     */
 
 
-Each @ArgSet(X) defines a test case. For example, if we want to test a Palindrome class, we would use
+Each @ArgSet(X) defines a test case **Except for the first case, that is for the seconds before the code is timedout**. For example, if we want to test a Palindrome class, we would use
 
 
     java Palindrome argument1 argument2 argument3 argument4
 
 
-for ArgSet(1), 
+for ArgSet(2), 
 
 
     java Palindrome argument1 argument2
 
 
-for ArgSet(2), and
+for ArgSet(3), and
 
 
     java Palindrome argument1 argument2 argument3
 
 
-for ArgSet(3).
+for ArgSet(4).
 
 
 
