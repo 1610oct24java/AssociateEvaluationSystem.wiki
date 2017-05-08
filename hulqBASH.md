@@ -5,7 +5,7 @@ A source code evaluation REST service that downloads two files from the S3 bucke
 
 We are hosting an independent service (on a separate EC2 instance) to compile, execute, and evaluate source code.
 
-Languages Currently Supported: Java(8)[.java], C[.c], C++[.cpp], C#[.cs]
+Languages Currently Supported: Java(8)[.java], C[.c], C++[.cpp], C#[.cs] (not in Docker ATM), Python[.py].
 
 Evaluation is done in a Docker container to prevent users from executing commands that might be harmful for the system.
 
