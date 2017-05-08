@@ -194,5 +194,8 @@ for ArgSet(4).
 ### Implementing Additional Languages:
 hulqBASH v2 includes several major improvements, the most important of which is the modularity of language implementation. The BASH source implements config files for each language, and includes a readme file that enumerates the specifications for adding new configurations to the system. 
 
+### Running in postman
+**URL** `http://<url>:<port>/submission`
+**Body** `{"submission":"<UserInputFile>","solution":"<SolutionFile>"}`
 
 
