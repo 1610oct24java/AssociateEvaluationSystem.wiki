@@ -11,7 +11,7 @@ Evaluation is done in a Docker container to prevent users from executing command
 
 ## Docker
 The last line of the Dockerfile denoted by
-`#======= FILES SHOULD GO HERE  ====`
+"`#======= FILES SHOULD GO HERE  ====`"
 **MUST** be the last line of the file if something is being added to the file, make sure it is added before that.
 
 ## Uploads
