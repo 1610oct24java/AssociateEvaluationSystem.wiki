@@ -7,6 +7,8 @@ We are hosting an independent service (on a separate EC2 instance) to compile, e
 
 Languages Currently Supported: Java(8)[.java], C[.c], C++[.cpp], C#[.cs]
 
+Evaluation is done in a Docker container to prevent users from executing commands that might be harmful for the system.
+
 ## Uploads
 
 An S3 bucket in Amazon uses a key instead of a filename to reference a specific file.
